@@ -1,0 +1,109 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body */
+body {
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(135deg, #6f7ae0, #7b5bbd);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Card */
+.card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 560px;
+  padding: 30px 32px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Title */
+.card h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 22px;
+}
+
+/* Dropdowns */
+select {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 14px;
+  outline: none;
+}
+
+select:focus {
+  border-color: #6f7ae0;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #6f7ae0, #5c66d6);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 18px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(111, 122, 224, 0.5);
+}
+
+/* Output Box */
+pre {
+  background: #f6f7fb;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #222;
+  max-height: 320px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  border-left: 4px solid #6f7ae0;
+}
+
+/* Scrollbar */
+pre::-webkit-scrollbar {
+  width: 6px;
+}
+
+pre::-webkit-scrollbar-thumb {
+  background: #b5b9f0;
+  border-radius: 10px;
+}
+
+pre::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .card {
+    margin: 16px;
+    padding: 24px;
+  }
+
+  .card h1 {
+    font-size: 22px;
+  }
+}
